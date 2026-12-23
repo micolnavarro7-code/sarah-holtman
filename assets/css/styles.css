@@ -196,6 +196,7 @@ section{ position:relative; }
   margin-top:34px; font-family:var(--ff-serif); font-style:italic;
   font-size:1.3rem; color:var(--gold-soft);
 }
+.intro__cta{ justify-content:center; margin-top:36px; }
 
 /* =========================================================
    ABOUT
