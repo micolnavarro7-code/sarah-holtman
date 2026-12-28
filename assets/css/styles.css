@@ -104,14 +104,15 @@ h1, h2, h3, h4, .section-title, .discretion__title{ text-wrap:balance; }
   color:var(--gold); margin-top:5px; line-height:1.4;
   max-width:24rem; text-wrap:balance;   /* envuelve equilibrado, sin palabras sueltas */
 }
-/* Cabecera: un pelín más grande (es lo que vendemos y tiene que verse).
-   Ancho limitado para que envuelva en 2 líneas equilibradas y no se corte. */
-.brand .brand__tag{ font-size:.6rem; letter-spacing:.14em; margin-top:7px; max-width:15rem; }
+/* Cabecera: en UNA sola línea y algo más grande (es lo que vendemos y tiene que
+   verse). En pantallas donde no cabe junto al menú se oculta (media queries). */
+.brand .brand__tag{ font-size:.7rem; letter-spacing:.06em; margin-top:7px; max-width:none; white-space:nowrap; }
 
-.nav{ display:flex; align-items:center; gap:36px; }
-.nav__links{ display:flex; gap:34px; list-style:none; }
+.nav{ display:flex; align-items:center; gap:26px; }
+.nav__links{ display:flex; gap:22px; list-style:none; }
 .nav__links a{
-  font-size:.74rem; letter-spacing:.2em; text-transform:uppercase; color:var(--cream);
+  font-size:.74rem; letter-spacing:.13em; text-transform:uppercase; color:var(--cream);
+  white-space:nowrap;   /* evita que un enlace largo (ej. "Cómo trabajamos") se parta */
   position:relative; padding:4px 0; transition:color .3s;
 }
 .nav__links a::after{
@@ -168,8 +169,14 @@ h1, h2, h3, h4, .section-title, .discretion__title{ text-wrap:balance; }
 }
 .hero h1 em{ font-style:italic; color:var(--gold-soft); }
 .hero__sub{
-  max-width:10em; margin:0 0 22px;
+  max-width:10em; margin:0 0 18px;
   font-family:var(--ff-serif); font-style:italic; font-weight:500;
+}
+/* Frase de promesa, justo debajo de la principal y alineada con ella. */
+.hero__promise{
+  max-width:26em; margin:0 0 24px;
+  font-family:var(--ff-serif); font-style:italic; font-size:clamp(1.05rem,1.9vw,1.3rem);
+  color:var(--gold-soft); letter-spacing:.02em; line-height:1.45;
 }
 .hero__rule{
   display:block; width:60px; height:1px; background:var(--gold);
@@ -375,9 +382,9 @@ form .form-msg{ font-size:.82rem; color:var(--gold-soft); margin-top:14px; min-h
 /* =========================================================
    RESPONSIVE
    ========================================================= */
-/* En pantallas intermedias el eslogan de cabecera convive con el menú y no cabe:
-   se oculta ahí (sigue visible en móvil y en el pie). */
-@media (max-width:1200px){
+/* En pantallas intermedias el eslogan de cabecera (a una línea) no cabe junto al
+   menú: se oculta ahí (sigue visible en móvil y en el pie). */
+@media (max-width:1240px){
   .brand .brand__tag{ display:none; }
 }
 @media (max-width:1040px){
@@ -393,8 +400,9 @@ form .form-msg{ font-size:.82rem; color:var(--gold-soft); margin-top:14px; min-h
   .burger{ display:block; }
   .nav{ gap:18px; }
 
-  /* Sin menú visible hay sitio: el eslogan vuelve bajo el nombre (compacto). */
-  .brand .brand__tag{ display:block; font-size:.56rem; letter-spacing:.14em; }
+  /* Sin menú visible hay sitio: el eslogan vuelve bajo el nombre. En móvil no
+     cabe en una línea, así que aquí sí se permite envolver (equilibrado). */
+  .brand .brand__tag{ display:block; font-size:.58rem; letter-spacing:.12em; white-space:normal; max-width:20rem; }
 
   /* Mobile menu panel */
   .mobile-menu{

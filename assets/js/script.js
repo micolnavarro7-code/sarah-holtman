@@ -7,7 +7,7 @@
    --------------------------------------------------------- */
 const CONFIG = {
   brandName:  "Sarah Holtman",
-  email:      "info@sarahmanagement.com",  // ← email real (dominio propio)
+  email:      "sarahholtmanmanagement@gmail.com",  // ← email real (provisional hasta activar buzón del dominio)
   phone:      "+34 681 080 700",                   // ← teléfono real (mostrado)
   whatsapp:   "34681080700",                       // ← WhatsApp SIN + ni espacios (país+número)
   waText: {

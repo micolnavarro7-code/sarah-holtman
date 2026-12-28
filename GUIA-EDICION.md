@@ -42,7 +42,7 @@ En **`web/assets/js/script.js`**, al principio, bloque `CONFIG`:
 
 ```js
 const CONFIG = {
-  email:    "info@sarahmanagement.com",
+  email:    "sarahholtmanmanagement@gmail.com",
   phone:    "+34 681 080 700",
   whatsapp: "34681080700",   // sin + ni espacios
 };
