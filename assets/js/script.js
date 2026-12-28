@@ -138,7 +138,7 @@ const I18N = {
     "hero.scroll": "Desliza",
 
     "intro.lead": "Acceso excepcional. Atención personal. Discreción\u00a0absoluta.",
-    "intro.body": "Desde viajes privados y estancias exclusivas hasta experiencias a medida, adquisiciones y peticiones personales, cuidamos cada detalle a través de una red de confianza de colaboradores cuidadosamente\u00a0seleccionados.",
+    "intro.body": "Desde viajes privados y estancias exclusivas hasta experiencias a medida, adquisiciones y peticiones personales, cuidamos cada detalle a través de una red de confianza de colaboradores cuidadosamente seleccionados.",
     "intro.single": "Una única persona de contacto para todo lo que\u00a0importa.",
 
     "about.index": "Nosotros",
