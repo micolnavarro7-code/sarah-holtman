@@ -101,10 +101,12 @@ h1, h2, h3, h4, .section-title, .discretion__title{ text-wrap:balance; }
 }
 .brand__tag{
   display:block; font-size:.54rem; letter-spacing:.2em; text-transform:uppercase;
-  color:var(--gold); margin-top:5px;
+  color:var(--gold); margin-top:5px; line-height:1.4;
+  max-width:24rem; text-wrap:balance;   /* envuelve equilibrado, sin palabras sueltas */
 }
-/* Cabecera: un pelín más grande (es lo que vendemos y tiene que verse) */
-.brand .brand__tag{ font-size:.64rem; letter-spacing:.17em; margin-top:7px; }
+/* Cabecera: un pelín más grande (es lo que vendemos y tiene que verse).
+   Ancho limitado para que envuelva en 2 líneas equilibradas y no se corte. */
+.brand .brand__tag{ font-size:.6rem; letter-spacing:.14em; margin-top:7px; max-width:15rem; }
 
 .nav{ display:flex; align-items:center; gap:36px; }
 .nav__links{ display:flex; gap:34px; list-style:none; }
