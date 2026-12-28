@@ -102,7 +102,7 @@ h1, h2, h3, h4, .section-title, .discretion__title{ text-wrap:balance; }
 .brand__tag{
   display:block; font-size:.54rem; letter-spacing:.2em; text-transform:uppercase;
   color:var(--gold); margin-top:5px; line-height:1.4;
-  max-width:24rem; text-wrap:balance;   /* envuelve equilibrado, sin palabras sueltas */
+  text-wrap:balance;   /* reparto equilibrado al envolver (p. ej. en móvil) */
 }
 /* Cabecera: en UNA sola línea y algo más grande (es lo que vendemos y tiene que
    verse). En pantallas donde no cabe junto al menú se oculta (media queries). */
@@ -403,6 +403,9 @@ form .form-msg{ font-size:.82rem; color:var(--gold-soft); margin-top:14px; min-h
   /* Sin menú visible hay sitio: el eslogan vuelve bajo el nombre. En móvil no
      cabe en una línea, así que aquí sí se permite envolver (equilibrado). */
   .brand .brand__tag{ display:block; font-size:.58rem; letter-spacing:.12em; white-space:normal; max-width:20rem; }
+
+  /* Ubicación de portada más compacta en móvil para que no baje "· Mónaco" solo. */
+  .hero__place{ font-size:.72rem; letter-spacing:.2em; }
 
   /* Mobile menu panel */
   .mobile-menu{
