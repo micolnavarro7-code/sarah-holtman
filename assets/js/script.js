@@ -7,7 +7,7 @@
    --------------------------------------------------------- */
 const CONFIG = {
   brandName:  "Sarah Holtman",
-  email:      "sarahholtmanmanagement@gmail.com",  // ← email real
+  email:      "info@sarahholtmanmanagement.com",  // ← email real (dominio propio)
   phone:      "+34 681 080 700",                   // ← teléfono real (mostrado)
   whatsapp:   "34681080700",                       // ← WhatsApp SIN + ni espacios (país+número)
   waText: {
@@ -23,7 +23,7 @@ const CONFIG = {
    --------------------------------------------------------- */
 const I18N = {
   en: {
-    "brand.tag": "Private Concierge",
+    "brand.tag": "Private Concierge · Lifestyle Management · Private Acquisitions",
     "nav.about": "About", "nav.services": "Services", "nav.destinations": "Destinations",
     "nav.experience": "Experience", "nav.contact": "Contact",
 
@@ -120,11 +120,11 @@ const I18N = {
     "form.err": "Please complete the required fields.",
 
     "footer.rights": "All rights reserved.",
-    "footer.tagline": "Private Concierge & Lifestyle Management · Costa Blanca · Ibiza · Monaco"
+    "footer.tagline": "Private Concierge · Lifestyle Management · Private Acquisitions · Costa Blanca · Ibiza · Monaco"
   },
 
   es: {
-    "brand.tag": "Conserjería Privada",
+    "brand.tag": "Conserjería Privada · Gestión de Estilo de Vida · Compras Exclusivas",
     "nav.about": "Nosotros", "nav.services": "Servicios", "nav.destinations": "Destinos",
     "nav.experience": "Cómo trabajamos", "nav.contact": "Contacto",
 
@@ -221,11 +221,11 @@ const I18N = {
     "form.err": "Por favor, completa los campos obligatorios.",
 
     "footer.rights": "Todos los derechos reservados.",
-    "footer.tagline": "Conserjería Privada y Gestión de Estilo de Vida · Costa Blanca · Ibiza · Mónaco"
+    "footer.tagline": "Conserjería Privada · Gestión de Estilo de Vida · Compras Exclusivas · Costa Blanca · Ibiza · Mónaco"
   },
 
   fr: {
-    "brand.tag": "Conciergerie Privée",
+    "brand.tag": "Conciergerie Privée · Lifestyle Management · Acquisitions Privées",
     "nav.about": "À propos", "nav.services": "Services", "nav.destinations": "Destinations",
     "nav.experience": "Notre méthode", "nav.contact": "Contact",
 
@@ -322,11 +322,11 @@ const I18N = {
     "form.err": "Veuillez compléter les champs obligatoires.",
 
     "footer.rights": "Tous droits réservés.",
-    "footer.tagline": "Conciergerie Privée & Lifestyle Management · Costa Blanca · Ibiza · Monaco"
+    "footer.tagline": "Conciergerie Privée · Lifestyle Management · Acquisitions Privées · Costa Blanca · Ibiza · Monaco"
   },
 
   it: {
-    "brand.tag": "Concierge Privato",
+    "brand.tag": "Concierge Privato · Lifestyle Management · Acquisizioni Private",
     "nav.about": "Chi siamo", "nav.services": "Servizi", "nav.destinations": "Destinazioni",
     "nav.experience": "Come lavoriamo", "nav.contact": "Contatti",
 
@@ -423,7 +423,7 @@ const I18N = {
     "form.err": "Per favore, compila i campi obbligatori.",
 
     "footer.rights": "Tutti i diritti riservati.",
-    "footer.tagline": "Concierge Privato & Lifestyle Management · Costa Blanca · Ibiza · Monaco"
+    "footer.tagline": "Concierge Privato · Lifestyle Management · Acquisizioni Private · Costa Blanca · Ibiza · Monaco"
   }
 };
 
